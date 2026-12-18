@@ -1,8 +1,6 @@
 # Hi, I'm Cherry
 ---
-
 Check out my pinned projects below!
-
 ---
 
 ## Contact
